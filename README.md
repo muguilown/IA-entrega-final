@@ -557,4 +557,4 @@ Os arquivos CSV presentes no repositório registram os resultados dos experiment
 
 **Murilo Silva**
 
-Atividade desenvolvida para a disciplina de **Aplicações de Inteligência Artificial**.
+Atividade desenvolvida para a disciplina de **Inteligência Artificial**.
