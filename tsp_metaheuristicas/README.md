@@ -1,31 +1,16 @@
-# TSP com ACO e PSO
+# Travelling Salesman Problem (TSP)
 
-Estrutura sugerida:
+Compare Ant Colony Optimization, Tabu Search and Simulated Annealing on
+TSPLIB instances. The CLI reports route cost, runtime, convergence and the
+gap to a known optimal tour when one is available.
 
-tsp_metaheuristicas/
-├── main.py
-├── aco.py
-├── pso.py
-├── tsp_utils.py
-└── datasets/
-    ├── bayg29.tsp
-    ├── a280.tsp
-    ├── d493.tsp
-    └── ali535.tsp
-
-## Executar
+From the repository root:
 
 ```bash
-python main.py
+python tsp_metaheuristicas/main.py
 ```
 
-O programa:
-1. pede o nome do arquivo `.tsp`;
-2. lê automaticamente EUC_2D, GEO ou EXPLICIT;
-3. calcula um baseline aleatório;
-4. permite escolher ACO, PSO ou os dois;
-5. solicita os hiperparâmetros;
-6. mostra custo, melhoria e tempo;
-7. gera gráficos quando houver coordenadas.
-
-Os valores entre colchetes são os padrões. Basta pressionar Enter para aceitá-los.
+Enter an instance such as `bayg29.tsp`, choose an algorithm and configure
+its parameters. The parser supports EUC_2D, GEO and selected EXPLICIT formats.
+The current implementation uses dense distance matrices; large instances
+can require substantial memory and runtime.

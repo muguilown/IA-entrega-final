@@ -48,8 +48,7 @@ def criar_modelos():
                         max_iter=500,
                         tol=1e-3,
                         class_weight="balanced",
-                        random_state=42,
-                        n_jobs=2
+                        random_state=42
                     )
                 )
             ]),
